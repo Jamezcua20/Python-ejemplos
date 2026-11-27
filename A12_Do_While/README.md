@@ -1,21 +1,7 @@
-# A12 — Menú repetitivo
+# Programación en Python: Menús repetitivos (equivalente a do-while)
 
-## Contexto
+En C tenemos el `do-while`, que nos asegura que el bloque se ejecute al menos una vez. Python no tiene esa estructura como tal. Lo podemos simular con un `while True` y revisar la condición de salida dentro del ciclo. No dejen el `break` fuera del condicional porque su menú se cerraría después de una sola vuelta.
 
-Terminal de mantenimiento de la Baticomputadora.
+## Ejercicio
 
-## Tu misión
-
-Ejecuta el menú al menos una vez y termina con la opción 0.
-
-## Conceptos a tomar en cuenta
-
-Python no dispone de `do-while`; `while True` y `break` permiten ese patrón.
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+Desarrolla el menú de diagnóstico de la Baticomputadora. La opción 1 muestra el diagnóstico; la opción 0 termina el programa. Cualquier otra opción muestra un error y vuelve a solicitar un comando.

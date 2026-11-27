@@ -1,12 +1,10 @@
 """
-=== A12: MENÚ REPETITIVO ===
+=== MENÚS REPETITIVOS (EQUIVALENTE A DO-WHILE) ===
 
-Contexto: Terminal de mantenimiento de la Baticomputadora.
-
-Tu misión (requerimientos técnicos):
-Ejecuta el menú al menos una vez y termina con la opción 0.
+Desarrolla el menú de diagnóstico de la Baticomputadora. La opción 1 muestra el diagnóstico; la opción 0 termina el programa. Cualquier otra opción muestra un error y vuelve a solicitar un comando.
 """
 
+# El menu se ejecuta al menos una vez, el break nos saca del while
 while True:
     opcion = input("1=Diagnóstico, 0=Salir: ").strip()
     if opcion == "0":

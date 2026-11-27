@@ -1,12 +1,7 @@
-"""
-=== A03: ENTRADA Y SALIDA ===
+# Entrada y salida de datos
+# Solicita una lectura ADC de 12 bits (0 a 4095), un voltaje y el estado del sistema (s/n). Convierte los datos a su tipo correspondiente y muestra el voltaje con dos decimales. Si la lectura o el estado no son válidos, avisa al operador.
 
-Contexto: Panel de adquisición de datos de sensores.
-
-Tu misión (requerimientos técnicos):
-Solicita un valor ADC, voltaje y estado; valida el rango y muestra los resultados.
-"""
-
+# Lectura de datos: input() siempre devuelve texto
 try:
     adc = int(input("ADC (0-4095): "))
     voltaje = float(input("Voltaje: "))

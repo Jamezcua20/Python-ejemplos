@@ -1,12 +1,7 @@
-"""
-=== A22: OPERADORES BITWISE ===
+# Operaciones bitwise
+# Utiliza dos valores de ocho bits para mostrar el resultado de AND, OR, XOR, NOT y los desplazamientos. Imprime cada resultado en binario y hexadecimal. Para las operaciones que puedan exceder ocho bits, conserva sólo los ocho inferiores.
 
-Contexto: Introducción a registros simulados de ocho bits.
-
-Tu misión (requerimientos técnicos):
-Demuestra AND, OR, XOR, NOT y desplazamientos.
-"""
-
+# Registros de prueba de 8 bits (OJO con el complemento)
 a, b = 0b10101100, 0b00111100
 for nombre, resultado in [("AND", a & b), ("OR", a | b), ("XOR", a ^ b),
                           ("NOT", ~a & 0xFF), ("LSHIFT", (a << 1) & 0xFF), ("RSHIFT", a >> 1)]:

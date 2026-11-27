@@ -1,21 +1,13 @@
-# A23 — Máscaras básicas
+# Programación en Python: Operaciones bitwise: calentamiento
 
-## Contexto
+Antes de hacer cosas más complicadas, vamos a encender, apagar, leer e invertir bits por separado. Recuerden que el bit 0 es el de la derecha. No tienen que escribir todas las máscaras a mano; con `1 << posición` ya las pueden generar.
 
-Simulación de un registro de control.
+## Ejercicio
 
-## Tu misión
+Vamos a simular las operaciones que haríamos sobre un registro de control de 8 bits.
 
-Enciende bit 3, alterna bit 0 dos veces, lee y limpia bit 5.
-
-## Conceptos a tomar en cuenta
-
-Los operadores compuestos modifican la variable mediante reasignación.
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+1. Inicializa registro en 0x00.
+2. OR: enciende exclusivamente el bit 3.
+3. XOR: invierte dos veces el estado del bit 0.
+4. AND: fuerza el bit 5 en 1 y posteriormente verifica si está activo.
+5. AND + NOT: apaga exclusivamente el bit 5 e imprime el estado final.

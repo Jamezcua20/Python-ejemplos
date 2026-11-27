@@ -1,21 +1,11 @@
-# A32 — Codificación XOR
+# Programación en Python: Hail Mary: codificación XOR
 
-## Contexto
+Hay una propiedad del XOR que nos sirve un buen: si aplican dos veces la misma máscara, recuperan el dato original. OJO, esto no significa que ya hicieron un sistema de cifrado seguro. Lo utilizaremos únicamente para practicar cómo se revierte una operación bitwise.
 
-Canal de telemetría simulado de la Hail Mary.
+## Ejercicio
 
-## Tu misión
+La Hail Mary utiliza una máscara XOR para una prueba de codificación reversible (no es cifrado seguro).
 
-Aplica XOR con una máscara y recupera el byte original.
-
-## Conceptos a tomar en cuenta
-
-XOR con una máscara fija es una transformación reversible, no cifrado seguro.
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+1. Dato inicial = 0xA7, máscara = 0x5C.
+2. Aplica XOR para obtener el dato codificado.
+3. Utiliza la MISMA máscara sobre el resultado y verifica que recuperas el byte original.

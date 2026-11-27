@@ -1,21 +1,7 @@
-# A16 — Inversión de trayectoria
+# Programación en Python: Listas: trayectoria de un servomotor
 
-## Contexto
+Si guardaron las posiciones de un brazo robótico durante su recorrido de ida, para regresar necesitan leerlas en el orden contrario. En C lo hicimos recorriendo los índices al revés. Aquí también lo vamos a hacer así primero; al final les dejo la forma corta de Python para que comparen. No confundan copiar una lista con darle otro nombre.
 
-El brazo robótico debe regresar al punto inicial.
+## Ejercicio
 
-## Tu misión
-
-Copia cinco posiciones en orden inverso sin alterar la secuencia original.
-
-## Conceptos a tomar en cuenta
-
-El slicing `[::-1]` genera una nueva lista; `reverse()` modifica la original.
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+Guarda cinco posiciones de prueba (0 a 180 grados) de un brazo robótico. Construye otra lista con las posiciones en orden inverso. Imprime ambas sin modificar la trayectoria original.

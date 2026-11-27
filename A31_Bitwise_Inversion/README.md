@@ -1,21 +1,11 @@
-# A31 — Protocolo de inversión
+# Programación en Python: Protocolo de inversión
 
-## Contexto
+No confundan invertir los bits con utilizar NOT. El NOT cambia ceros por unos; aquí queremos que el bit 7 termine en el 0, el 6 en el 1 y así sucesivamente. Para hacerlo necesitamos sacar cada bit de su posición y llevarlo a la que le corresponde.
 
-Una trama didáctica llega con el orden de bits invertido.
+## Ejercicio
 
-## Tu misión
+La terminal recibe un byte de prueba cuyo orden de bits debe invertirse para su interpretación.
 
-Invierte los ocho bits y verifica que repetir la operación restaura el valor.
-
-## Conceptos a tomar en cuenta
-
-Invertir el orden de bits no equivale a aplicar NOT.
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+1. Declara el dato 0x96.
+2. Diseña una función que lea cada bit y lo coloque en la posición contraria (7-i). No utilices NOT para invertir las posiciones.
+3. Aplica la función 2 veces y verifica que recuperas el dato original.

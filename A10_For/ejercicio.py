@@ -1,11 +1,6 @@
-"""
-=== A10: BUCLE FOR ===
+# Ciclo for
+# Simula la calibración de un servomotor. Recorre desde 0 hasta 180 grados en pasos de 30 e imprime cada posición que debería alcanzar. No estamos controlando físicamente ningún servo todavía.
 
-Contexto: Secuencia de calibración de un servomotor.
-
-Tu misión (requerimientos técnicos):
-Recorre ángulos de 0 a 180 grados en pasos de 30.
-"""
-
+# El 181 no se incluye en el range, llegamos hasta 180
 for angulo in range(0, 181, 30):
     print(f"Calibrando: {angulo}°")

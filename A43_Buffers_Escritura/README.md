@@ -1,21 +1,12 @@
-# A43 — Escritura binaria
+# Programación en Python: Buffers: recalibración de registros
 
-## Contexto
+Si para leer una palabra a partir de cierta posición utilizamos `unpack_from`, para escribirla directamente usamos `pack_into`. No necesitan construir otra trama completa para cambiar dos bytes. OJO, revisen cuántos bytes tiene reservado el búfer antes de intentar escribirle.
 
-Un registro virtual contiene dos palabras de 16 bits.
+## Ejercicio
 
-## Tu misión
+La terminal de diagnóstico de la Ishimura necesita modificar una palabra dentro de un banco de telemetría simulado.
 
-Modifica la segunda palabra directamente en un bytearray.
-
-## Conceptos a tomar en cuenta
-
-`pack_into()` escribe sobre un buffer mutable de tamaño suficiente.
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+1. Declara un bytearray de 4 bytes.
+2. Guarda 0x1234 y 0xABCD en big-endian utilizando struct.pack_into().
+3. Modifica únicamente la segunda palabra a 0x55AA.
+4. Imprime el estado inicial y final y verifica que la primera palabra no sufrió cambios.

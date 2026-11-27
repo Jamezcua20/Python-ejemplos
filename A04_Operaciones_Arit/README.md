@@ -1,21 +1,7 @@
-# A04 — Operaciones aritméticas
+# Programación en Python: Operaciones aritméticas
 
-## Contexto
+Aquí no hay mucho que explicarles si ya saben C. Lo que sí quiero que revisen es la diferencia entre `/` y `//`: el primero devuelve el cociente real y el segundo redondea hacia abajo. Para calcular la corriente de una resistencia nos interesa el primero, de otra forma podrían terminar imprimiendo 0 A cuando realmente sí existe una corriente.
 
-Banco de pruebas de resistencias.
+## Ejercicio
 
-## Tu misión
-
-Calcula corriente y potencia a partir de voltaje y resistencia.
-
-## Conceptos a tomar en cuenta
-
-`/` divide, `//` realiza división hacia abajo y `%` calcula el residuo.
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+Calcula la corriente y potencia disipadas por una resistencia de 100 ohms conectada a 12 V. Utiliza la ley de Ohm y muestra los resultados con unidades. No realices la división si la resistencia es menor o igual a cero.

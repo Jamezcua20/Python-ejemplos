@@ -1,14 +1,18 @@
 """
-=== A16: INVERSIÓN DE TRAYECTORIA ===
+=== LISTAS: TRAYECTORIA DE UN SERVOMOTOR ===
 
-Contexto: El brazo robótico debe regresar al punto inicial.
-
-Tu misión (requerimientos técnicos):
-Copia cinco posiciones en orden inverso sin alterar la secuencia original.
+Guarda cinco posiciones de prueba (0 a 180 grados) de un brazo robótico. Construye otra lista con las posiciones en orden inverso. Imprime ambas sin modificar la trayectoria original.
 """
 
-ida = [0, 30, 90, 120, 180]
-regreso = ida[::-1]
-print("Ida:", ida)
-print("Regreso:", regreso)
-assert ida == regreso[::-1]
+sec_inicial = [0, 30, 90, 120, 180]
+sec_reversion = []
+
+# Comenzamos desde la ultima posicion de la lista
+for i in range(len(sec_inicial) - 1, -1, -1):
+    sec_reversion.append(sec_inicial[i])
+
+print("Secuencia inicial:", sec_inicial)
+print("Secuencia de regreso:", sec_reversion)
+
+# OJO, también podemos hacer esto con sec_inicial[::-1]
+# Pero el punto del ejercicio es que entiendan el recorrido de indices

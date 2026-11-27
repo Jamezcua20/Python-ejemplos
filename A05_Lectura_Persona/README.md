@@ -1,21 +1,7 @@
-# A05 — Datos y cadenas
+# Programación en Python: Lectura de datos y cadenas
 
-## Contexto
+Para imprimir varias variables en una misma línea no tienen que andar concatenando todo con `+`. Usen una f-string: ponen una `f` antes de las comillas y dentro de las llaves colocan la variable. Si la persona pone espacios antes o después de su nombre, `strip()` los quita. No les modifica los espacios que estén dentro del nombre.
 
-Registro de personal del laboratorio.
+## Ejercicio
 
-## Tu misión
-
-Solicita nombre y edad; muestra una ficha usando f-strings.
-
-## Conceptos a tomar en cuenta
-
-Los métodos de `str` devuelven nuevas cadenas; el texto es inmutable.
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+Pide el nombre y edad de una persona, valida que el nombre no esté vacío y la edad no sea negativa. Imprime ambos datos en una ficha de registro usando una f-string.

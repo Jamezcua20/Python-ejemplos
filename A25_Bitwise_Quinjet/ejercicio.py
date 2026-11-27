@@ -1,12 +1,20 @@
+""" =====================================================================
+   DIAGNÓSTICO DEL QUINJET
+   =====================================================================
+   Contexto: El Quinjet cuenta con un registro de estado de 1 byte para
+   realizar el diagnóstico de sus subsistemas.
+
+   Tu Misión (Requerimientos Técnicos):
+   1. Mapa del registro: bit 0 = motor, bit 2 = navegación, bit 7 =
+      alerta.
+   2. Inicializa motor y alerta activos. Verifica si motor Y navegación
+      están encendidos al mismo tiempo.
+   3. Activa navegación y limpia la alerta sin modificar los demás bits.
+   4. Imprime el estado final.
+   =====================================================================
 """
-=== A25: DIAGNÓSTICO DEL QUINJET ===
 
-Contexto: Un registro codifica sensores y subsistemas de vuelo.
-
-Tu misión (requerimientos técnicos):
-Consulta dos banderas simultáneas, activa una y limpia otra.
-"""
-
+# Máscaras de estado de cada subsistema
 MOTOR, NAVEGACION, ALERTA = 1 << 0, 1 << 2, 1 << 7
 estado = MOTOR | ALERTA
 requeridos = MOTOR | NAVEGACION

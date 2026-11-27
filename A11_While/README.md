@@ -1,21 +1,7 @@
-# A11 — Bucle while
+# Programación en Python: Ciclo while
 
-## Contexto
+Supongan que tienen una electroválvula que se debe quedar abierta mientras el nivel del tanque sea menor al 70%. No sabemos cuántas veces vamos a medir antes de llegar ahí, pero sí conocemos la condición que debe cumplirse para seguir. Es por eso que nos sirve el `while`. Recuerden actualizar el nivel dentro del ciclo o se les va a quedar eternamente ahí.
 
-Llenado simulado de un tanque.
+## Ejercicio
 
-## Tu misión
-
-Incrementa el nivel hasta alcanzar el punto de operación.
-
-## Conceptos a tomar en cuenta
-
-Un `while` necesita una condición de salida alcanzable.
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+Simula el llenado de un tanque inicialmente vacío. En cada iteración aumenta el nivel hasta 15 puntos porcentuales, sin superar el objetivo de 70%. Al alcanzar el objetivo imprime que la válvula se cerró.

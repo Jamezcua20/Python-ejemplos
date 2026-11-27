@@ -1,12 +1,7 @@
-"""
-=== A04: OPERACIONES ARITMÉTICAS ===
+# Operaciones aritméticas
+# Calcula la corriente y potencia disipadas por una resistencia de 100 ohms conectada a 12 V. Utiliza la ley de Ohm y muestra los resultados con unidades. No realices la división si la resistencia es menor o igual a cero.
 
-Contexto: Banco de pruebas de resistencias.
-
-Tu misión (requerimientos técnicos):
-Calcula corriente y potencia a partir de voltaje y resistencia.
-"""
-
+# Ley de Ohm (no podemos dividir entre cero)
 voltaje = 12.0
 resistencia = 100.0
 if resistencia > 0:

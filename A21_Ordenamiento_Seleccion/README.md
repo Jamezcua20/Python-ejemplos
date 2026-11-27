@@ -1,21 +1,12 @@
-# A21 — Selección
+# Programación en Python: Ordenamiento por selección: baterías de Wakanda
 
-## Contexto
+Ahora en lugar de intercambiar cada que encontremos dos elementos desordenados, vamos a buscar el menor de todo el bloque y al terminar hacemos el intercambio. El ahorro está en la cantidad de escrituras, no en que deje de hacer comparaciones. Revisen cómo cambia el índice del mínimo en cada vuelta.
 
-Balance de seis baterías del escudo Wakanda.
+## Ejercicio
 
-## Tu misión
+Shuri necesita determinar el orden de recarga de 6 baterías del escudo de Wakanda.
 
-Ordena de menor a mayor usando selección, con un intercambio por pasada como máximo.
-
-## Conceptos a tomar en cuenta
-
-El algoritmo ilustra el concepto de intercambio; las listas de Python no tienen el mismo consumo de memoria que uint8_t[].
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+1. Almacena los 6 porcentajes de carga en una lista.
+2. Implementa el método de ordenamiento por selección de MENOR a MAYOR.
+3. Realiza como máximo un intercambio por cada iteración externa. No utilices sort() ni sorted().
+4. Imprime el orden de las baterías.

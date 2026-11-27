@@ -1,12 +1,19 @@
+""" =====================================================================
+   REFERENCIAS ANIDADAS: COPIAS
+   =====================================================================
+   Contexto: Una configuración contiene una lista interna de canales que
+   puede terminar compartida entre distintas copias.
+
+   Tu Misión (Requerimientos Técnicos):
+   1. Declara un diccionario con la lista de canales [1, 2, 3].
+   2. Realiza una copia superficial y una copia profunda.
+   3. Modifica el primer canal a través de la copia superficial. Imprime
+      las tres configuraciones y comprueba que la copia profunda no
+      cambió.
+   =====================================================================
 """
-=== A41: REFERENCIAS ANIDADAS ===
 
-Contexto: Varias configuraciones contienen listas internas.
-
-Tu misión (requerimientos técnicos):
-Compara copia superficial y profunda para evitar cambios compartidos involuntarios.
-"""
-
+# Copia superficial vs. copia profunda (listas dentro de objetos)
 from copy import deepcopy
 original = {"canales": [1, 2, 3]}
 superficial = original.copy()

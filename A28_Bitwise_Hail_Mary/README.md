@@ -1,21 +1,11 @@
-# A28 — Telemetría Hail Mary
+# Programación en Python: Hail Mary: empaquetado de telemetría
 
-## Contexto
+Un byte tiene dos grupos de cuatro bits (nibbles). Podemos guardar dos valores de 0 a 15 dentro del mismo byte si desplazamos el primero cuatro posiciones y colocamos el segundo abajo. Si meten un número mayor a 15, van a invadir el campo vecino.
 
-Un byte contiene dos campos de telemetría.
+## Ejercicio
 
-## Tu misión
+La terminal de la Hail Mary tiene que transmitir dos mediciones codificadas dentro de un solo byte.
 
-Empaqueta dos valores de cuatro bits y recupéralos.
-
-## Conceptos a tomar en cuenta
-
-Un nibble contiene cuatro bits.
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+1. Declara energía = 9 y temperatura codificada = 12. Ambos datos deben estar entre 0 y 15.
+2. Empaquetado: energía en bits 7-4, temperatura en bits 3-0.
+3. Imprime el byte en hexadecimal y recupera los dos valores originales.

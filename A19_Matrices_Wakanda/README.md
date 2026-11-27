@@ -1,21 +1,12 @@
-# A19 — Escudo de Wakanda
+# Programación en Python: Matrices: escudo de Wakanda
 
-## Contexto
+Hasta ahora recorrieron las matrices por filas. En este ejercicio lo haremos también por columnas. El índice de columna debe quedarse fijo mientras cambian las filas; no intercambien los índices, sobre todo porque esta matriz no es cuadrada. Ya con eso pueden calcular el promedio de cada sector.
 
-Matriz de energía de tres filas por cinco sectores.
+## Ejercicio
 
-## Tu misión
+Shuri necesita revisar la distribución de energía de los generadores del escudo de Wakanda.
 
-Calcula promedios por columna, brecha mínima y diferencia máxima-mínima.
-
-## Conceptos a tomar en cuenta
-
-`zip(*matriz)` permite recorrer columnas de una matriz rectangular.
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+1. Declara una matriz de 3 filas y 5 columnas con porcentajes de carga de 0 a 100.
+2. Recorre la matriz por columnas y calcula el promedio de cada sector: Norte, Sur, Este, Oeste y Central.
+3. Localiza la brecha: guarda la coordenada [fila][columna] de la celda con menor energía.
+4. Calcula la diferencia directa entre los valores máximo y mínimo de todo el escudo.

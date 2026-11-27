@@ -1,21 +1,11 @@
-# A30 — Stark Omnibus
+# Programación en Python: Stark Industries: Omnibus
 
-## Contexto
+Ahora vamos a meter más de dos campos en una misma palabra. Les recomiendo dibujar primero las 16 casillas en una hoja y separar qué bits pertenecen a cada dato. Si se equivocan por una casilla al hacer el shift, pueden alterar otro campo sin darse cuenta.
 
-Un registro de 16 bits integra identificador y estado.
+## Ejercicio
 
-## Tu misión
+Industrias Stark dispone de una palabra de 16 bits para identificar un dispositivo y reportar su estado.
 
-Construye y extrae campos de 4, 8 y 4 bits.
-
-## Conceptos a tomar en cuenta
-
-Los tamaños de los campos deben quedar especificados antes de empaquetar.
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+1. Mapa: bits 15-12 = identificador 3, bits 11-4 = valor 175, bits 3-0 = banderas 5.
+2. Construye la palabra usando desplazamientos y OR.
+3. Aísla cada campo mediante máscaras y desplazamientos. Imprime los resultados.

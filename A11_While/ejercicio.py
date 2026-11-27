@@ -1,12 +1,7 @@
-"""
-=== A11: BUCLE WHILE ===
+# Ciclo while
+# Simula el llenado de un tanque inicialmente vacío. En cada iteración aumenta el nivel hasta 15 puntos porcentuales, sin superar el objetivo de 70%. Al alcanzar el objetivo imprime que la válvula se cerró.
 
-Contexto: Llenado simulado de un tanque.
-
-Tu misión (requerimientos técnicos):
-Incrementa el nivel hasta alcanzar el punto de operación.
-"""
-
+# Simulamos el nivel, no estamos accionando una valvula real
 nivel = 0
 while nivel < 70:
     nivel = min(70, nivel + 15)

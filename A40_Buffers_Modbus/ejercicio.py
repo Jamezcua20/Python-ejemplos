@@ -1,12 +1,22 @@
+""" =====================================================================
+   PARSER DE PALABRAS MODBUS (SIMULACIÓN)
+   =====================================================================
+   Contexto: Un transceptor recibe cuatro palabras de datos de 16 bits.
+   Debemos modificar el byte alto de la última palabra sin alterar el
+   resto del banco. No se trata de una trama RTU completa.
+
+   Tu Misión (Requerimientos Técnicos):
+   1. Declara el bytearray con las palabras 0x11AA, 0x22BB, 0x33CC,
+      0x44DD, en big-endian.
+   2. Diseña una rutina process_stream() que valide el tamaño de 8 bytes y
+      lea la primera palabra.
+   3. Crea una vista del búfer y suma 0x11 al byte alto de la última
+      palabra. Limita el resultado a 8 bits para no alterar el byte bajo.
+   4. Reporte de registros: imprime las 4 palabras en hexadecimal.
+   =====================================================================
 """
-=== A40: PARSER DE PALABRAS MODBUS SIMULADO ===
 
-Contexto: Cuatro palabras de 16 bits deben modificarse sin alterar las demás.
-
-Tu misión (requerimientos técnicos):
-Lee la primera palabra, modifica solamente el byte alto de la última y reporta todas las palabras.
-"""
-
+# Trabajamos con 4 palabras, no con una trama RTU completa
 import struct
 
 def process_stream(paquete):

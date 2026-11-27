@@ -1,21 +1,11 @@
-# A37 — Feed de datos
+# Programación en Python: Feed de datos: iteradores
 
-## Contexto
+Cuando hacíamos aritmética de punteros en C podíamos leer una posición y después avanzar a la que sigue. Python tiene iteradores que sirven para recorrer datos sin que tengamos que estar llevando el índice a mano. `next()` nos entrega un elemento y avanza el recorrido. No es un puntero de memoria, aunque para esta tarea nos recuerda a uno.
 
-Una secuencia de lecturas alimenta un filtro.
+## Ejercicio
 
-## Tu misión
+El sistema de adquisición recibe cuatro lecturas consecutivas. La primera se utilizará como cabecera de prueba.
 
-Recorre un iterable con un iterador y extrae datos de manera secuencial.
-
-## Conceptos a tomar en cuenta
-
-Un iterador conserva su posición y produce elementos hasta agotarse.
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+1. Crea un iterador a partir de las cuatro lecturas.
+2. Utiliza next() para extraer la primera muestra.
+3. Recorre el resto del iterador sin volver a inicializarlo.

@@ -1,11 +1,5 @@
-"""
-=== A01: HELLO WORLD ===
+# Primeros pasos
+# Imprimir un mensaje en la terminal para comprobar que Python quedó instalado correctamente.
 
-Contexto: Primer arranque de la terminal de Industrias Stark.
-
-Tu misión (requerimientos técnicos):
-Imprime un saludo y confirma que Python funciona.
-"""
-
+# No ocupamos declarar un main para este primer ejemplo
 print("Hello, World!")
-print("Sistema en línea. Bienvenidos, muchachos.")

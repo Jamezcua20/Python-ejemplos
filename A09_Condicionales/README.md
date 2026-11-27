@@ -1,21 +1,7 @@
-# A09 — Sistema de becas
+# Programación en Python: Condicionales: sistema de becas
 
-## Contexto
+El punto de este ejercicio es que se fijen en los límites. Si declaran que el promedio se guarda con decimales, no tiene sentido que un 9.45 quede fuera por haber escrito `<= 9.4`. Primero revisen el rango más alto y después el que le sigue. Prueben también qué pasa con ingresos exactamente iguales a 1500.
 
-Clasificación de estudiantes por promedio e ingresos.
+## Ejercicio
 
-## Tu misión
-
-Asigna 50% desde 9.5, 25% desde 8.5 con ingresos menores a 1500 y ninguna en otro caso.
-
-## Conceptos a tomar en cuenta
-
-`and`, `or` y `not` son operadores lógicos.
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+Una universidad asigna 50% de beca con promedio de 9.5 a 10, sin importar ingresos. Para promedio de 8.5 hasta antes de 9.5 asigna 25% únicamente si los ingresos son menores a 1500. Los demás no reciben beca. Valida promedio de 0 a 10 e ingresos no negativos.

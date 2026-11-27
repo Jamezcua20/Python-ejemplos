@@ -1,21 +1,12 @@
-# A44 — Inversión in-place
+# Programación en Python: Buffers: inversión in-place
 
-## Contexto
+Para cerrar este bloque vamos a invertir un búfer sin declarar otro de 16 bytes. Dibujen el primer y el último índice; intercambien esos valores y después avancen una casilla desde cada extremo hacia el centro. No ocupan ordenar los valores, nomás cambiar su posición. El mismo algoritmo funciona aunque los bytes no estén previamente ordenados.
 
-Un bloque de 16 bytes debe invertirse sin un arreglo auxiliar.
+## Ejercicio
 
-## Tu misión
+Dado un arreglo lineal de 16 bytes que representa un búfer de datos, se requiere invertir el orden directamente en su almacenamiento.
 
-Intercambia extremos usando dos índices y una variable temporal conceptual; verifica el resultado.
-
-## Conceptos a tomar en cuenta
-
-Python no permite aritmética de punteros C; los índices permiten resolver el problema in-place. La copia esperada solo se usa para comprobar el resultado.
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+1. Diseña una función que reciba el búfer.
+2. Intercambia los extremos con dos índices y una variable temporal, avanzando hacia el centro.
+3. [PROHIBIDO]: utilizar reverse() o declarar otro arreglo dentro de la función.
+4. Imprime el resultado y comprueba que el algoritmo funciona también con un búfer vacío, uno de un byte y otro de longitud impar.

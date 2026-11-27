@@ -1,21 +1,12 @@
-# A24 — Campos de un registro
+# Programación en Python: Campos de un registro
 
-## Contexto
+Hasta ahorita le hemos estado moviendo a los registros de un bit a la vez. ¿Qué pasa si el modo de operación ocupa tres bits? Para leerlo aplicamos una máscara y desplazamos el resultado; para escribirlo primero limpiamos esas casillas y después metemos el nuevo valor. No borren todo el registro.
 
-Configuración de un periférico virtual.
+## Ejercicio
 
-## Tu misión
+Un periférico virtual utiliza 3 bits de su registro para almacenar el modo de funcionamiento.
 
-Extrae un campo de tres bits, sustituye su valor sin alterar el resto.
-
-## Conceptos a tomar en cuenta
-
-Primero limpia el campo; luego inserta el valor desplazado.
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+1. Declara el registro 0b10110110.
+2. Aísla los bits 4, 3 y 2 y guarda el modo anterior.
+3. Limpia esas 3 casillas y escribe el valor 2 sin alterar los demás bits.
+4. Reporta el modo anterior y el registro en binario.

@@ -1,18 +1,17 @@
 """
-=== A14: TEMPERATURA DE MOTOR ===
-
-Contexto: Seis lecturas térmicas durante un turno de trabajo.
-
-Tu misión (requerimientos técnicos):
-Calcula promedio y máximo recorriendo una lista.
+Se requiere registrar y analizar el comportamiento térmico de un motor eléctrico durante un turno. Guarda seis temperaturas, recorre la lista para obtener el promedio y la máxima absoluta. Muestra ambas con dos decimales.
 """
 
+# Lecturas de prueba del motor (pueden cambiar los valores)
 temperaturas = [41.5, 43.2, 46.0, 49.2, 47.1, 45.3]
-suma = 0.0
-maxima = temperaturas[0]
+promt = 0.0
+tmax = temperaturas[0]
+
+# Calculo de metricas sin utilizar sum() ni max()
 for temperatura in temperaturas:
-    suma += temperatura
-    if temperatura > maxima:
-        maxima = temperatura
-print(f"Promedio: {suma / len(temperaturas):.2f} °C")
-print(f"Pico: {maxima:.2f} °C")
+    promt += temperatura
+    if temperatura > tmax:
+        tmax = temperatura
+
+print(f"Temperatura promedio: {promt / len(temperaturas):.2f} °C")
+print(f"Temperatura maxima: {tmax:.2f} °C")

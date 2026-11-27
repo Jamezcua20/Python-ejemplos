@@ -1,12 +1,7 @@
-"""
-=== A05: DATOS Y CADENAS ===
+# Lectura de datos y cadenas
+# Pide el nombre y edad de una persona, valida que el nombre no esté vacío y la edad no sea negativa. Imprime ambos datos en una ficha de registro usando una f-string.
 
-Contexto: Registro de personal del laboratorio.
-
-Tu misión (requerimientos técnicos):
-Solicita nombre y edad; muestra una ficha usando f-strings.
-"""
-
+# Lectura de datos del operador
 nombre = input("Nombre: ").strip()
 try:
     edad = int(input("Edad: "))

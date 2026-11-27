@@ -1,12 +1,7 @@
-"""
-=== A35: REFERENCIAS Y MUTABILIDAD ===
+# Referencias y mutabilidad
+# Crea una lista, asígnala a un segundo nombre y crea una copia aparte. Modifica la primera posición mediante el segundo nombre y compara los tres resultados. Repite una asignación con enteros para contrastar el comportamiento.
 
-Contexto: Equivalente conceptual a la introducción a punteros en C.
-
-Tu misión (requerimientos técnicos):
-Demuestra alias, copia e inmutabilidad con enteros y listas.
-"""
-
+# Dos nombres pueden hacer referencia a una misma lista
 original = [10, 20, 30]
 alias = original
 copia = original.copy()

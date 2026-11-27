@@ -1,12 +1,18 @@
+""" =====================================================================
+   PROTOCOLO DE INVERSIÓN
+   =====================================================================
+   Contexto: La terminal recibe un byte de prueba cuyo orden de bits debe
+   invertirse para su interpretación.
+
+   Tu Misión (Requerimientos Técnicos):
+   1. Declara el dato 0x96.
+   2. Diseña una función que lea cada bit y lo coloque en la posición
+      contraria (7-i). No utilices NOT para invertir las posiciones.
+   3. Aplica la función 2 veces y verifica que recuperas el dato original.
+   =====================================================================
 """
-=== A31: PROTOCOLO DE INVERSIÓN ===
 
-Contexto: Una trama didáctica llega con el orden de bits invertido.
-
-Tu misión (requerimientos técnicos):
-Invierte los ocho bits y verifica que repetir la operación restaura el valor.
-"""
-
+# No es complemento: cambiamos la posición de cada bit
 def invertir_bits(dato):
     resultado = 0
     for i in range(8):

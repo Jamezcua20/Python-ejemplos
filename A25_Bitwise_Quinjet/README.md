@@ -1,21 +1,12 @@
-# A25 — Diagnóstico del Quinjet
+# Programación en Python: Diagnóstico del Quinjet
 
-## Contexto
+Si en un `if` ponen nada más `estado & mascara`, les va a dar verdadero con que uno de los bits esté encendido. En este caso ocupamos que estén los dos. Comparen el resultado del AND con la máscara completa. Es un detalle pequeño pero cambia por completo lo que están validando.
 
-Un registro codifica sensores y subsistemas de vuelo.
+## Ejercicio
 
-## Tu misión
+El Quinjet cuenta con un registro de estado de 1 byte para realizar el diagnóstico de sus subsistemas.
 
-Consulta dos banderas simultáneas, activa una y limpia otra.
-
-## Conceptos a tomar en cuenta
-
-Comparar con la máscara completa verifica que estén activos todos los bits seleccionados.
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+1. Mapa del registro: bit 0 = motor, bit 2 = navegación, bit 7 = alerta.
+2. Inicializa motor y alerta activos. Verifica si motor Y navegación están encendidos al mismo tiempo.
+3. Activa navegación y limpia la alerta sin modificar los demás bits.
+4. Imprime el estado final.

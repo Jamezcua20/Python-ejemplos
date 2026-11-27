@@ -1,12 +1,18 @@
+""" =====================================================================
+   HAIL MARY: CODIFICACIÓN XOR
+   =====================================================================
+   Contexto: La Hail Mary utiliza una máscara XOR para una prueba de
+   codificación reversible (no es cifrado seguro).
+
+   Tu Misión (Requerimientos Técnicos):
+   1. Dato inicial = 0xA7, máscara = 0x5C.
+   2. Aplica XOR para obtener el dato codificado.
+   3. Utiliza la MISMA máscara sobre el resultado y verifica que recuperas
+      el byte original.
+   =====================================================================
 """
-=== A32: CODIFICACIÓN XOR ===
 
-Contexto: Canal de telemetría simulado de la Hail Mary.
-
-Tu misión (requerimientos técnicos):
-Aplica XOR con una máscara y recupera el byte original.
-"""
-
+# Aplicamos 2 veces la misma máscara XOR
 dato, mascara = 0xA7, 0x5C
 codificado = dato ^ mascara
 recuperado = codificado ^ mascara

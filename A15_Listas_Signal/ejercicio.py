@@ -1,12 +1,10 @@
 """
-=== A15: FILTRO ULTRASÓNICO ===
+=== LISTAS: FILTRO DE SEÑAL ULTRASÓNICA ===
 
-Contexto: Ruido en un sensor de proximidad de una banda transportadora.
-
-Tu misión (requerimientos técnicos):
-Sustituye lecturas fuera del rango 0–100 cm por cero.
+Un sensor ultrasónico de una banda transportadora entrega ocho lecturas. Recorre las ocho posiciones y sustituye por cero cualquier dato menor a 0 o mayor a 100 cm. Imprime la lista ya corregida.
 """
 
+# Lecturas de prueba, modificamos las casillas de la misma lista
 signal = [10, -2, 45, 110, 60, 72, 100, 0]
 for i, lectura in enumerate(signal):
     if not 0 <= lectura <= 100:

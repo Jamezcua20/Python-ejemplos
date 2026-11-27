@@ -1,12 +1,20 @@
 # Programación en Python
 
-Si están leyendo esto, aquí tienen el complemento del material de C. La idea es que puedan repasar programación, pero ahora desde Python y con ejemplos relacionados con Mecatrónica, electrónica y sistemas embebidos.
+Si ya revisaron los ejemplos que les dejé en C, aquí les dejo también el material de Python. La idea es que puedan comparar cómo se resuelven algunas de las cosas que estuvimos viendo, y de paso que tengan con qué repasar cuando lo ocupen.
 
-Van a encontrar desde un simple `Hello World` hasta manipulación de tramas binarias, referencias y buffers. Ojo, Python no sustituye a C en todos los microcontroladores; aquí lo usaremos principalmente para herramientas, simulaciones y procesamiento de datos.
+OJO, no les estoy diciendo que dejen de programar en C para los micros. Python nos va a servir un buen para hacer pruebas desde la compu, procesar datos de sensores o trabajar con información que recibimos por algún protocolo de comunicación. Más adelante veremos las diferencias, sobre todo cuando lleguemos a las operaciones de bits y a los punteros (que aquí no vamos a utilizar como en C).
 
-## Requisitos
+## Antes de comenzar
 
-Python 3.10 o superior. No se necesitan paquetes externos. Los ejemplos utilizan datos simulados; algunos ejercicios introductorios solicitan datos por consola. Para ejecutar uno, entren a su carpeta y escriban `python ejercicio.py` (o `python3 ejercicio.py`).
+Instalen Python 3.10 o una versión posterior. No ocupan instalar librerías externas para estos ejemplos. Si abren la terminal dentro de la carpeta de una práctica, pueden ejecutar el archivo de esta forma:
+
+```bash
+python ejercicio.py
+```
+
+Si están en Windows y ese comando no funciona, intenten con `py ejercicio.py`; en algunos sistemas se utiliza `python3 ejercicio.py`.
+
+Los README explican lo necesario para cada ejercicio. Los datos que utilizamos para sensores, servos y registros son simulados, no conecten hardware esperando que estos ejemplos controlen el micro directamente.
 
 ## Índice
 
@@ -57,13 +65,12 @@ Python 3.10 o superior. No se necesitan paquetes externos. Los ejemplos utilizan
 | A43 | [Escritura binaria](A43_Buffers_Escritura/) |
 | A44 | [Inversión in-place](A44_Buffers_Inversion/) |
 
-## Ruta de aprendizaje
+---
 
-- A01–A13: fundamentos.
-- A14–A21: listas, matrices y algoritmos.
-- A22–A34: registros, máscaras y tramas.
-- A35–A44: referencias, mutabilidad y buffers.
+Comiencen por donde ocupen repasar, pero si no recuerdan cómo se utilizan las listas y los ciclos, no tiene mucho sentido que se vayan directamente al parser de Modbus.
 
-Mucho ánimo y éxito en lo que se viene, muchachos.
+* **Mucho ánimo y éxito en lo que se viene muchachos.**
+
+Nos estamos viendo.
 
 Atte: Your Pal, The Mechanic.

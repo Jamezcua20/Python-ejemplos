@@ -1,21 +1,11 @@
-# A29 — Secuenciador Hail Mary
+# Programación en Python: Hail Mary: secuenciador
 
-## Contexto
+Desplazar un registro a la izquierda no es lo mismo que rotarlo. En una rotación, el bit que iba a salir por la izquierda tiene que entrar por la derecha. Guarden ese dato antes de perderlo con la máscara de ocho bits. Esto les puede servir para simular una secuencia de LEDs.
 
-Ocho indicadores deben activarse de forma cíclica.
+## Ejercicio
 
-## Tu misión
+El panel de indicadores de la Hail Mary utiliza un registro de ocho bits para representar una secuencia de encendido.
 
-Implementa rotación circular de un registro de ocho bits.
-
-## Conceptos a tomar en cuenta
-
-La máscara conserva el ancho; el bit más significativo retorna a la posición cero.
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+1. Inicializa registro = 0b10000001.
+2. Antes de desplazar a la izquierda, guarda el estado del bit 7. Inserta ese bit en la casilla 0.
+3. Realiza 8 rotaciones e imprime cada estado. Comprueba que regresa al patrón inicial.

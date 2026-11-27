@@ -1,12 +1,7 @@
-"""
-=== A08: SELECTOR DE MODOS ===
+# Selector de modos (match / case)
+# El panel de un robot dispone de tres modos: 0 = reposo, 1 = manual y 2 = automático. Imprime el modo correspondiente y contempla el caso en que se reciba un comando que no existe.
 
-Contexto: Panel de control de un robot.
-
-Tu misión (requerimientos técnicos):
-Selecciona un modo mediante match/case e incluye un caso inválido.
-"""
-
+# Selector de modos (equivalente al switch para este ejemplo)
 modo = 2
 match modo:
     case 0:

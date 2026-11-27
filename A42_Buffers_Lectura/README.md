@@ -1,21 +1,11 @@
-# A42 — Lectura por desplazamiento
+# Programación en Python: Buffers: lectura por desplazamiento
 
-## Contexto
+En C movíamos un puntero cierta cantidad de posiciones para llegar a donde nos interesaba. Aquí podemos indicar directamente un offset en bytes con `struct.unpack_from()`. Si el dato que buscan comienza después de una cabecera de dos bytes, el desplazamiento debe ser 2, no 1. Recuerden que se cuenta desde cero.
 
-Registro binario con cabecera y carga útil.
+## Ejercicio
 
-## Tu misión
+Un fragmento de prueba contiene una cabecera de dos bytes seguida de dos palabras de datos.
 
-Usa desplazamientos y struct.unpack_from para extraer un valor sin copiar todo el buffer.
-
-## Conceptos a tomar en cuenta
-
-Comprueba la longitud del buffer antes de decodificar tramas de origen externo.
-
-## Ejecución
-
-```bash
-python ejercicio.py
-```
-
-Intenten resolverlo antes de consultar el código. Después, modifiquen los datos de entrada y comprueben que el resultado sigue teniendo sentido.
+1. Entrada hexadecimal: 01 03 00 FA 00 64.
+2. Lee los dos bytes de la cabecera.
+3. Extrae la primera palabra de datos a partir del offset 2 con struct.unpack_from(). No copies todo el búfer.
